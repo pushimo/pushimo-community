@@ -6,7 +6,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Pushimo Community: alerts from Home Assistant, Docker, WooCommerce and GitHub Actions arrive on a phone as push notifications" width="100%">
+  <img src="assets/hero-light.svg" alt="Pushimo Community: alerts from the Pushimo API, Cloudflare, Laravel, WordPress and Zapier arrive on a phone as push notifications" width="100%">
 </picture>
 </a>
 </p>
