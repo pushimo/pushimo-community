@@ -110,13 +110,11 @@ Each link is a step-by-step guide.
 ## Get the Pushimo app
 
 <p>
-<a href="https://play.google.com/store/apps/details?id=com.pushimo.pushimo"><img src="assets/google-play.svg" alt="Get the Pushimo Android app on Google Play" height="54"></a>
-<a href="https://apps.microsoft.com/detail/9pfj5571dwj7"><img src="assets/microsoft-store.svg" alt="Get Pushimo Desktop for Windows from the Microsoft Store" height="54"></a>
-<a href="https://chromewebstore.google.com/detail/pushimo-push-notification/aelmpgklkmhbbhjadafaahodmankkobc"><img src="assets/chrome-web-store.svg" alt="Add the Pushimo extension from the Chrome Web Store" height="54"></a>
-<a href="https://pushimo.com/notify/?app=ios"><img src="assets/iphone-notify-me.svg" alt="Get notified when the Pushimo iPhone app is on the App Store" height="54"></a>
+<a href="https://pushimo.com/app/"><img src="assets/button-phone-app.svg" alt="Pushimo phone app for push notifications" width="264"></a>
+<a href="https://pushimo.com/desktop/"><img src="assets/button-desktop.svg" alt="Pushimo Desktop app for your computer" width="264"></a><br>
+<a href="https://pushimo.com/chrome-extension/"><img src="assets/button-chrome.svg" alt="Pushimo Chrome extension" width="264"></a>
+<a href="https://pushimo.com/download/"><img src="assets/button-download.svg" alt="All Pushimo downloads" width="264"></a>
 </p>
-
-The iPhone app is not on the App Store yet. Leave your email and we will tell you the day it is. All apps are on the [download page](https://pushimo.com/download/).
 
 ## Support
 
@@ -157,7 +155,7 @@ Send one POST request to `https://api.pushimo.com/v1/push` with your API key, a 
 
 ### Which devices can receive notifications?
 
-Android phones and Windows computers. For iPhone and Mac, follow the [download page](https://pushimo.com/download/).
+Your phone, your computer and your Chrome browser. The [download page](https://pushimo.com/download/) lists every app you can install today.
 
 ---
 
